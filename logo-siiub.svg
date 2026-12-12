@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 72" width="120" height="72" role="img" aria-label="Siiub">
+  <!-- Siiub circular striped S emblem -->
+  <g transform="translate(60, 21)">
+    <!-- Upper-right red curved band -->
+    <path d="M -8 -16 C 3 -20, 16 -14, 17 -2 C 12 -6, 4 -9, -4 -7 Z" fill="#9c0b0f" />
+    <!-- Upper-left dark curves -->
+    <path d="M -15 -7 C -13 -13, -7 -16, -1 -15 C -6 -11, -10 -7, -11 -2 Z" fill="#222222" />
+    <!-- Diagonal parallel ribbon stripes forming the S -->
+    <path d="M -14 -2 C -10 2, -2 4, 7 7 C 13 9, 16 12, 16 15 C 10 11, 2 9, -7 6 C -13 4, -16 1, -14 -2 Z" fill="#9c0b0f" />
+    <path d="M -15 3 C -10 7, -1 9, 8 12 C 13 14, 15 16, 13 18 C 7 15, -2 13, -10 10 C -15 8, -17 5, -15 3 Z" fill="#222222" />
+    <path d="M -11 -9 C -6 -5, 3 -3, 12 0 C 16 2, 17 5, 16 7 C 10 4, 2 2, -7 -1 C -12 -3, -14 -6, -11 -9 Z" fill="#222222" />
+    <!-- Lower-left red curved band -->
+    <path d="M -17 7 C -15 16, -3 21, 9 18 C 3 16, -5 14, -12 9 Z" fill="#9c0b0f" />
+  </g>
+
+  <!-- Flanking red horizontal lines with dots -->
+  <line x1="6" y1="36" x2="36" y2="36" stroke="#a31217" stroke-width="1" />
+  <circle cx="36" cy="36" r="2.2" fill="#a31217" />
+  <line x1="84" y1="36" x2="114" y2="36" stroke="#a31217" stroke-width="1" />
+  <circle cx="84" cy="36" r="2.2" fill="#a31217" />
+
+  <!-- Siiub wordmark -->
+  <text x="60" y="61" text-anchor="middle"
+        font-family="Arial, Helvetica, sans-serif" font-weight="700" font-size="23"
+        letter-spacing="-0.3" fill="#1a1a1a">Siiub</text>
+</svg>

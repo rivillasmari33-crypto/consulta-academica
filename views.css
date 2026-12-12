@@ -1,0 +1,189 @@
+.intro-blue {
+  font-size: 10.5px;
+  line-height: 1.28;
+  font-weight: 700;
+  color: var(--blue-legal);
+  margin-bottom: 14px;
+  text-align: justify;
+}
+
+.intro-orange {
+  font-size: 10.5px;
+  line-height: 1.28;
+  font-weight: 700;
+  color: var(--orange-warn);
+  margin-bottom: 14px;
+}
+
+.legal-note {
+  font-size: 10.5px;
+  line-height: 1.28;
+  font-weight: 700;
+  color: var(--blue-legal);
+  margin-top: 18px;
+  text-align: justify;
+}
+
+/* Period blocks in Plan de estudios */
+.period-block {
+  margin-bottom: 18px;
+}
+
+.period-meta {
+  font-size: 11px;
+  line-height: 1.32;
+  font-weight: 700;
+  color: #111111;
+  margin-bottom: 3px;
+}
+
+.btn-pdf {
+  display: inline-block;
+  padding: 3px 8px;
+  margin: 2px 0 3px;
+  background-color: var(--red-btn);
+  border: 1px solid #8a1316;
+  border-radius: 3px;
+  color: #ffffff;
+  font-size: 10.5px;
+  font-weight: 700;
+  text-transform: uppercase;
+  cursor: pointer;
+}
+
+.btn-pdf:hover {
+  background-color: #8f1418;
+}
+
+/* Diagonal watermark overlay over tables */
+.table-watermark-wrap {
+  position: relative;
+  width: 100%;
+  overflow: hidden;
+}
+
+.watermark-layer {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  z-index: 2;
+  background-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='240' height='110'><text x='120' y='48' text-anchor='middle' transform='rotate(-24 120 55)' font-family='Arial, Helvetica, sans-serif' font-weight='700' font-size='14.5' fill='rgba(165,92,92,0.22)'>Documento no válido</text><text x='120' y='66' text-anchor='middle' transform='rotate(-24 120 55)' font-family='Arial, Helvetica, sans-serif' font-weight='700' font-size='10' fill='rgba(165,92,92,0.20)'>DEMOSTRACIÓN NO OFICIAL</text></svg>");
+  background-repeat: repeat;
+}
+
+/* SIIUB Classic Tables */
+.siiub-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 10.5px;
+  position: relative;
+  z-index: 1;
+}
+
+.siiub-table th {
+  background: linear-gradient(to bottom, var(--hdr-top) 0%, var(--hdr-bottom) 100%);
+  color: #111111;
+  font-weight: 700;
+  text-transform: uppercase;
+  text-align: center;
+  padding: 3px 6px;
+  border: 1px solid #e6b8b8;
+  font-size: 10.5px;
+  line-height: 1.2;
+}
+
+.siiub-table td {
+  padding: 2.5px 6px;
+  border: 1px solid var(--border-cell);
+  color: #1b1b1b;
+  vertical-align: middle;
+  line-height: 1.25;
+  background-color: rgba(255, 255, 255, 0.72);
+}
+
+.col-center {
+  text-align: center;
+}
+
+.col-left {
+  text-align: left;
+}
+
+/* Plan de estudios column widths */
+.plan-table .col-code {
+  width: 68px;
+  text-align: center;
+}
+
+.plan-table .col-grade {
+  width: 66px;
+  text-align: center;
+}
+
+/* Asignaturas inscritas column widths */
+.enrolled-table .col-code {
+  width: 56px;
+  text-align: center;
+}
+
+.enrolled-table .col-group {
+  width: 58px;
+  text-align: center;
+}
+
+.enrolled-table .col-date {
+  width: 118px;
+  text-align: center;
+}
+
+/* Notas parciales */
+.subject-grade-block {
+  margin-bottom: 14px;
+}
+
+.subject-grade-title {
+  font-size: 11px;
+  font-weight: 700;
+  color: #111111;
+  margin-bottom: 2px;
+}
+
+.grades-table .col-grade {
+  width: 72px;
+  text-align: center;
+}
+
+.grades-final-row td {
+  font-weight: 700;
+  border-top: 1px solid #d9b6b6;
+}
+
+/* Horario de clases */
+.schedule-table {
+  font-size: 9px;
+}
+
+.schedule-table th {
+  font-size: 9px;
+  padding: 3px 3px;
+}
+
+.schedule-table td {
+  padding: 2.5px 3px;
+  line-height: 1.2;
+}
+
+.schedule-table .col-cod {
+  width: 38px;
+  text-align: center;
+}
+
+.schedule-table .col-materia {
+  width: 96px;
+  text-align: left;
+}
+
+.schedule-table .col-day {
+  width: 66px;
+  text-align: center;
+}

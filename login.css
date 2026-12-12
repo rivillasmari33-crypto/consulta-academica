@@ -1,0 +1,206 @@
+body.mode-login {
+  background-color: #ffffff;
+  background-image: url('../assets/svg/bg-login-tile.svg');
+  background-repeat: repeat;
+  background-position: top left;
+  background-size: 162px 40px;
+}
+
+.login-screen {
+  width: 100%;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  padding: 0;
+}
+
+.login-column {
+  width: 274px;
+  max-width: 86vw;
+  min-height: 100vh;
+  background-color: #ffffff;
+  padding: 12px 14px 24px;
+  text-align: center;
+}
+
+@media (min-width: 600px) {
+  .login-column {
+    width: 300px;
+    padding: 16px 18px 28px;
+  }
+}
+
+.login-emblem {
+  display: block;
+  width: 142px;
+  height: auto;
+  margin: 0 auto 10px;
+}
+
+.login-form {
+  width: 100%;
+}
+
+.login-field {
+  margin-bottom: 10px;
+}
+
+.login-label-row {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  margin-bottom: 4px;
+}
+
+.login-label-text {
+  font-size: 13.5px;
+  font-weight: 400;
+  color: #222222;
+  letter-spacing: 0.4px;
+  text-transform: uppercase;
+  white-space: nowrap;
+}
+
+.login-line-left,
+.login-line-right {
+  flex: 1;
+  height: 1px;
+  background-color: #a31217;
+  position: relative;
+}
+
+.login-line-left::after {
+  content: '';
+  position: absolute;
+  right: -2px;
+  top: -1.5px;
+  width: 4px;
+  height: 4px;
+  border-radius: 50%;
+  background-color: #a31217;
+}
+
+.login-line-right::before {
+  content: '';
+  position: absolute;
+  left: -2px;
+  top: -1.5px;
+  width: 4px;
+  height: 4px;
+  border-radius: 50%;
+  background-color: #a31217;
+}
+
+.login-user-row {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 3px;
+}
+
+.login-input {
+  height: 22px;
+  border: 1px solid #767676;
+  border-radius: 2px;
+  padding: 1px 4px;
+  font-size: 12px;
+  color: #111111;
+  background-color: #ffffff;
+  outline: none;
+}
+
+.login-input:focus {
+  border-color: #333333;
+}
+
+.login-input--user {
+  width: 124px;
+}
+
+.login-input--wide {
+  width: 224px;
+  max-width: 100%;
+}
+
+.login-domain {
+  font-size: 11px;
+  color: #222222;
+  white-space: nowrap;
+}
+
+.login-forgot {
+  display: inline-block;
+  margin: 4px 0 8px;
+  background: transparent;
+  border: none;
+  font-size: 10.5px;
+  font-weight: 700;
+  font-style: italic;
+  color: #111111;
+  cursor: pointer;
+}
+
+.login-forgot:hover {
+  text-decoration: underline;
+}
+
+.login-submit {
+  display: block;
+  margin: 0 auto 10px;
+  padding: 3px 16px;
+  background: linear-gradient(to bottom, #f7f7f7, #e6e6e6);
+  border: 1px solid #d8d8d8;
+  border-radius: 8px;
+  color: #a31217;
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 0.3px;
+  text-transform: uppercase;
+  cursor: pointer;
+}
+
+.login-submit:hover {
+  background: linear-gradient(to bottom, #efefef, #dcdcdc);
+}
+
+.login-feedback {
+  margin: 6px auto 10px;
+  padding: 5px 7px;
+  font-size: 10.5px;
+  line-height: 1.3;
+  text-align: left;
+  border: 1px solid #d49696;
+  background-color: #fff6f6;
+  color: #8c090d;
+}
+
+.login-feedback.is-info {
+  border-color: #9bb8d6;
+  background-color: #f4f8fc;
+  color: #0b3b6b;
+}
+
+.login-note {
+  font-size: 10px;
+  line-height: 1.25;
+  color: #666666;
+  margin: 0 auto 14px;
+  max-width: 236px;
+}
+
+.login-siiub-logo {
+  display: block;
+  width: 122px;
+  height: auto;
+  margin: 4px auto 6px;
+}
+
+.login-ub-logo {
+  display: block;
+  width: 224px;
+  max-width: 100%;
+  height: auto;
+  margin: 0 auto;
+}

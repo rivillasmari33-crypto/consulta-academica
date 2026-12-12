@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 180 175" width="180" height="175" role="img" aria-label="Consulta Académica">
+  <!-- Outer dark red crescent ring -->
+  <circle cx="90" cy="76" r="68" fill="#9c0b0f" />
+  <!-- White separating ring -->
+  <circle cx="90" cy="76" r="55" fill="#ffffff" />
+  <!-- Inner solid red circle -->
+  <circle cx="90" cy="76" r="50" fill="#a80f14" />
+
+  <!-- Magnifying glass icon (white) -->
+  <g fill="none" stroke="#ffffff" stroke-linecap="round" stroke-linejoin="round">
+    <circle cx="83" cy="69" r="21" stroke-width="8.5" />
+    <line x1="99" y1="85" x2="117" y2="103" stroke-width="10" />
+  </g>
+
+  <!-- Bottom rectangular label with rounded lower corners -->
+  <path d="M 35 117 L 145 117 L 145 153 Q 145 164 134 164 L 46 164 Q 35 164 35 153 Z"
+        fill="#ffffff" stroke="#9c0b0f" stroke-width="4" />
+
+  <!-- Label text -->
+  <text x="90" y="137" text-anchor="middle"
+        font-family="Arial, Helvetica, sans-serif" font-weight="700" font-size="14.5"
+        letter-spacing="0.4" fill="#1a1a1a">CONSULTA</text>
+  <text x="90" y="154" text-anchor="middle"
+        font-family="Arial, Helvetica, sans-serif" font-weight="700" font-size="14.5"
+        letter-spacing="0.4" fill="#1a1a1a">ACADÉMICA</text>
+</svg>
